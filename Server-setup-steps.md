@@ -11,3 +11,4 @@
 2. Add one of the following under "script": 
 * exec /usr/bin/nodejs /home/ubuntu/GlanceApp/routes/index.js
 * exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www
+3. Run "sudo start node" or reboot
