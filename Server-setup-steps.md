@@ -15,7 +15,7 @@
 4. After restart this should get started automatically
 
 Sample:
-> start on runlevel [2345]
+ `start on runlevel [2345]
 stop on runlevel [06]
 
 
@@ -40,7 +40,7 @@ exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www
 #exec /usr/bin/nodejs /home/ubuntu/node-js-sample/index.js
 
 end script
-> 
+` 
 
 #### Auto start MongoDB daemon on startup
 1. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/BasicWebapp/data here)
