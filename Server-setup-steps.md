@@ -9,8 +9,8 @@
 #### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example--etc-init-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
 2. Add one of the following under "script": 
-+ exec /usr/bin/nodejs /home/ubuntu/GlanceApp/routes/index.js
-+ exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www
+exec /usr/bin/nodejs /home/ubuntu/GlanceApp/routes/index.js
+exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www
 3. Run "sudo start node" to test it (check log from /var/log/node for errors)
 4. After restart this should get started automatically
 
