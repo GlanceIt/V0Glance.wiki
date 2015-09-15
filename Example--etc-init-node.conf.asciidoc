@@ -1,7 +1,6 @@
 start on runlevel [2345]
 stop on runlevel [06]
 
-
 respawn
 respawn limit 99 5
 #respawn is used to start the nodejs again, even if it fails.
