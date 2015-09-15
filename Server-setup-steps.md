@@ -18,6 +18,6 @@
 #### Auto start MongoDB daemon on startup
 1. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/GlanceApp/data here)
 2. Run the following two commands ([found here](http://stackoverflow.com/a/22623543)): 
-1. "sudo chown -R mongodb %dbpath%"
-2. "sudo chgrp -R mongodb %dbpath%" 
+ 1. "sudo chown -R mongodb %dbpath%"
+ 2. "sudo chgrp -R mongodb %dbpath%" 
 This makes all the files in the data folder (dppath) accessible by mongodb. 
