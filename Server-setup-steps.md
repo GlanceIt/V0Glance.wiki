@@ -14,4 +14,5 @@
 3. Run "sudo start node" or reboot
 
 #### Auto start MongoDB daemon on startup
-1. Run update-rc.d mongodb defaults ([found here](http://askubuntu.com/a/89914))
+1. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/BasicWebapp/data here)
+2. Run update-rc.d mongodb defaults ([found here](http://askubuntu.com/a/89914))
