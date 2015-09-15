@@ -10,11 +10,11 @@
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example--etc-init-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
 2. Add one of the following under "script":
  1. exec /usr/bin/nodejs /home/ubuntu/GlanceApp/routes/index.js
- 2. exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www
+ 2. exec /usr/local/bin/node /home/ubuntu/GlanceApp/bin/www
 3. Run "sudo start node" to test it (check log from /var/log/node for errors)
 4. After restart this should get started automatically
 
 
 #### Auto start MongoDB daemon on startup
-1. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/BasicWebapp/data here)
+1. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/GlanceApp/data here)
 2. Run "sudo chown -R mongodb <dbpath>" and "sudo chgrp -R mongodb <dbpath>" ([found here](http://stackoverflow.com/a/22623543)). This makes all the files in the data dp folder accessible by mongodb. 
