@@ -7,7 +7,7 @@
 5. Click save and enjoy
 
 #### Auto start nodejs app on startup
-1. sudo vi /etc/init/node.conf 
+1. Create a node.conf file using [this example] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/).
 2. Add one of the following under "script": 
 * exec /usr/bin/nodejs /home/ubuntu/GlanceApp/routes/index.js
 * exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www
