@@ -15,7 +15,7 @@
 4. After restart this should get started automatically
 
 Sample:
- `start on runlevel [2345]
+` start on runlevel [2345]
 stop on runlevel [06]
 
 
